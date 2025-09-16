@@ -1,0 +1,187 @@
+/* Reset dasar */
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #000000;
+}
+
+/* Section event */
+.event-section {
+  margin-left: 250px;
+  padding: 280px 20px 20px 20px;
+  color: white;
+  min-height: calc(110vh - 60px);
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  font-weight: bold;
+  text-align: center;
+  line-height: 1.5;
+  letter-spacing: 1px;
+  overflow: auto;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* Judul */
+.event-title {
+  font-size: 28px;
+  color: orange;
+  margin-bottom: 10px;
+}
+
+.event-desc {
+  font-size: 16px;
+  margin-bottom: 30px;
+  color: #ffffff;
+}
+
+/* Grid card */
+.event-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* Kartu Event */
+.event-card {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 24px 20px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.06);
+  transition: transform 0.3s ease;
+  text-align: left;
+}
+
+.event-card:hover {
+  transform: translateY(-5px);
+}
+
+.event-card h2 {
+  font-size: 18px;
+  color: #ff6600;
+  margin-bottom: 12px;
+}
+
+.event-card p {
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 16px;
+}
+
+.event-tag {
+  display: inline-block;
+  font-size: 12px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: #ffede1;
+  color: #d44700;
+  font-weight: bold;
+}
+
+.sidebar-kiri {
+  width: 250px;
+  height: 100vh;
+  background: rgb(48, 48, 48);
+  top: 0;
+  left: 0;
+  position: fixed;
+  z-index: 100;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+  overflow-y: auto;
+}
+.sidebar-kiri .nama-toko {
+  color: white;
+  text-align: center;
+  font-weight: bold;
+  background: rgb(255, 115, 0);
+  padding: 10px;
+}
+
+.sidebar-kiri ul {
+  list-style: none;
+  padding: 10px;
+}
+.sidebar-kiri i {
+  margin-right: 10px;
+}
+
+.sidebar-kiri ul li {
+  margin: 30px 0;
+}
+
+.sidebar-kiri ul li a {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  font-weight: bold;
+  padding: 15px;
+  display: block;
+  width: 85%;
+  transition: all 0.3s ease;
+}
+
+.sidebar-kiri ul li a:hover {
+  background-color: rgb(255, 145, 0);
+  border-radius: 10px;
+  outline: 5px solid rgb(105, 68, 0);
+}
+.active {
+  background-color: orange;
+  border: 5px solid rgb(105, 68, 0);
+  font-size: 18px;
+  border-radius: 10px;
+}
+.background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: -1;
+  opacity: 0.7;
+  filter: blur(10px);
+  object-fit: cover;
+}
+.Nav-atas {
+  position: fixed;
+  top: 0;
+  left: 250px;
+  right: 0;
+  height: 60px;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 99;
+}
+.Nav-atas .icon-nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 30px;
+}
+.Nav-atas .icon-nav i {
+  cursor: pointer;
+  color: #ff5100;
+  transition: color 0.3s ease;
+  margin-left: 20px;
+}
+.Nav-atas .icon-nav i:hover {
+  color: orange;
+}
+.Nav-atas .judul {
+  font-size: 14px;
+  font-weight: bold;
+  color: #ff5100;
+  letter-spacing: 2px;
+  text-align: center;
+  margin: 0 auto;
+}
